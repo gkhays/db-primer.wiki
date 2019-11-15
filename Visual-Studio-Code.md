@@ -6,4 +6,4 @@ Navigate to [Download Visual Studio Code](https://code.visualstudio.com/Download
 
 At this point you should be ready to use VSCode! For more information, see the following.
 
-[Getting Started](https://code.visualstudio.com/docs/?dv=win)
+[Getting Started](https://code.visualstudio.com/docs/?dv=win) (with Visual Studio Code).
