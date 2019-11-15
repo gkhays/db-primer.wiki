@@ -1,8 +1,16 @@
 In addition to pgAdmin, we are using [usql](https://github.com/xo/usql) to illustrate a command line based approach.
 
+## Installation
+
+See the [installation instructions](https://github.com/xo/usql#installing) in the project repository.
+
+## Usage
+
 ```bash
 usql postgres://postgres@localhost:5432/devices?sslmode=disable
 ```
+
+### Results
 
 ```sql
 pg:postgres@localhost:5432/devices=> select * from accesspoint;
