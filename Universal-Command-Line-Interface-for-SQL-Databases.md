@@ -1,4 +1,4 @@
-In addition to pgAdmin, we are using [usql](https://github.com/xo/usql) to illustrate a command line based approach.
+In addition to pgAdmin, we may use [usql](https://github.com/xo/usql) to illustrate a command line based approach.
 
 ## Installation
 
