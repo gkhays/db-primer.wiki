@@ -8,6 +8,19 @@ See the [installation instructions](https://github.com/xo/usql#installing) in th
 
 ```bash
 usql postgres://postgres@localhost:5432/devices?sslmode=disable
+Connected with driver postgres (PostgreSQL 10.5)
+Type "help" for help.
+```
+
+### Help
+
+```sql
+pg:postgres@localhost:5432/devices=> help
+You are using usql, the universal command-line interface for SQL databases.
+Type:  \copyright for distribution terms
+       \? for help with usql commands
+       \g or terminate with semicolon to execute query
+       \q to quit
 ```
 
 ### Results
