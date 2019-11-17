@@ -1,5 +1,5 @@
-[Git for Windows](https://gitforwindows.org/)
+Git is available for several platforms, however, we will focus on [Git for Windows](https://gitforwindows.org/).
 
-[Downloading Git](https://git-scm.com/download/win)
+[Download Git](https://git-scm.com/download/win)
 
 Git Bash
