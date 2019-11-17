@@ -34,3 +34,9 @@ pg:postgres@localhost:5432/devices=> select * from accesspoint;
   3 | BELL456  | 44:e9:dd:4f:c2:7a | Sagemcom Broadband SAS        |       6
 (3 rows)
 ```
+
+### Quit
+
+```sql
+pg:postgres@localhost:5432/devices=> \q
+```
